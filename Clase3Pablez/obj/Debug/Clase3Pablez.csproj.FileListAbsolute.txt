@@ -1,0 +1,7 @@
+C:\Users\alumnotlsch\source\repos\Clase3Pablez\bin\Debug\Clase3Pablez.exe.config
+C:\Users\alumnotlsch\source\repos\Clase3Pablez\bin\Debug\Clase3Pablez.exe
+C:\Users\alumnotlsch\source\repos\Clase3Pablez\bin\Debug\Clase3Pablez.pdb
+C:\Users\alumnotlsch\source\repos\Clase3Pablez\obj\Debug\Clase3Pablez.csproj.AssemblyReference.cache
+C:\Users\alumnotlsch\source\repos\Clase3Pablez\obj\Debug\Clase3Pablez.csproj.CoreCompileInputs.cache
+C:\Users\alumnotlsch\source\repos\Clase3Pablez\obj\Debug\Clase3Pablez.exe
+C:\Users\alumnotlsch\source\repos\Clase3Pablez\obj\Debug\Clase3Pablez.pdb

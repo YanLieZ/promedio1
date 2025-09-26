@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{126C8A12-4B71-4DD3-ABF8-D18490FC7E65}|Clase3TallerPablo.csproj|c:\\users\\alumnotlsch\\source\\repos\\clase3tallerpablo\\circulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126C8A12-4B71-4DD3-ABF8-D18490FC7E65}|Clase3TallerPablo.csproj|solutionrelative:circulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126C8A12-4B71-4DD3-ABF8-D18490FC7E65}|Clase3TallerPablo.csproj|c:\\users\\alumnotlsch\\source\\repos\\clase3tallerpablo\\formasgeometricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126C8A12-4B71-4DD3-ABF8-D18490FC7E65}|Clase3TallerPablo.csproj|solutionrelative:formasgeometricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126C8A12-4B71-4DD3-ABF8-D18490FC7E65}|Clase3TallerPablo.csproj|c:\\users\\alumnotlsch\\source\\repos\\clase3tallerpablo\\triangulez.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126C8A12-4B71-4DD3-ABF8-D18490FC7E65}|Clase3TallerPablo.csproj|solutionrelative:triangulez.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126C8A12-4B71-4DD3-ABF8-D18490FC7E65}|Clase3TallerPablo.csproj|c:\\users\\alumnotlsch\\source\\repos\\clase3tallerpablo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126C8A12-4B71-4DD3-ABF8-D18490FC7E65}|Clase3TallerPablo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{126C8A12-4B71-4DD3-ABF8-D18490FC7E65}|Clase3TallerPablo.csproj|c:\\users\\alumnotlsch\\source\\repos\\clase3tallerpablo\\rectangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{126C8A12-4B71-4DD3-ABF8-D18490FC7E65}|Clase3TallerPablo.csproj|solutionrelative:rectangulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T17:19:19.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormasGeometricas.cs",
+              "DocumentMoniker": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\FormasGeometricas.cs",
+              "RelativeDocumentMoniker": "FormasGeometricas.cs",
+              "ToolTip": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\FormasGeometricas.cs",
+              "RelativeToolTip": "FormasGeometricas.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAABcAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T18:40:41.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Circulo.cs",
+              "DocumentMoniker": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\Circulo.cs",
+              "RelativeDocumentMoniker": "Circulo.cs",
+              "ToolTip": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\Circulo.cs",
+              "RelativeToolTip": "Circulo.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwBYAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T17:59:40.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Triangulez.cs",
+              "DocumentMoniker": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\Triangulez.cs",
+              "RelativeDocumentMoniker": "Triangulez.cs",
+              "ToolTip": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\Triangulez.cs",
+              "RelativeToolTip": "Triangulez.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA0AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T17:24:52.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Rectangulo.cs",
+              "DocumentMoniker": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\Rectangulo.cs",
+              "RelativeDocumentMoniker": "Rectangulo.cs",
+              "ToolTip": "C:\\Users\\alumnotlsch\\source\\repos\\Clase3TallerPablo\\Rectangulo.cs",
+              "RelativeToolTip": "Rectangulo.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwBAAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T17:59:25.412Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

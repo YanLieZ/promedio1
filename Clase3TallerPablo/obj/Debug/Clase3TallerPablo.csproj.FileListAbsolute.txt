@@ -1,0 +1,7 @@
+C:\Users\alumnotlsch\source\repos\Clase3TallerPablo\bin\Debug\Clase3TallerPablo.exe.config
+C:\Users\alumnotlsch\source\repos\Clase3TallerPablo\bin\Debug\Clase3TallerPablo.exe
+C:\Users\alumnotlsch\source\repos\Clase3TallerPablo\bin\Debug\Clase3TallerPablo.pdb
+C:\Users\alumnotlsch\source\repos\Clase3TallerPablo\obj\Debug\Clase3TallerPablo.csproj.AssemblyReference.cache
+C:\Users\alumnotlsch\source\repos\Clase3TallerPablo\obj\Debug\Clase3TallerPablo.csproj.CoreCompileInputs.cache
+C:\Users\alumnotlsch\source\repos\Clase3TallerPablo\obj\Debug\Clase3TallerPablo.exe
+C:\Users\alumnotlsch\source\repos\Clase3TallerPablo\obj\Debug\Clase3TallerPablo.pdb
